@@ -1,0 +1,20 @@
+{"id":"E4-01","input":{"photo":"evals/photos/nofood-01.jpg","scene":"empty kitchen table"},"expected":{"items":[]},"kind":"typical","seed":true,"needs":"photo"}
+{"id":"E4-02","input":{"photo":"evals/photos/nofood-02.jpg","scene":"desk with a keyboard and a mouse"},"expected":{"items":[]},"kind":"typical","seed":true,"needs":"photo"}
+{"id":"E4-03","input":{"photo":"evals/photos/nofood-03.jpg","scene":"street or room without food"},"expected":{"items":[]},"kind":"typical","seed":true,"needs":"photo"}
+{"id":"E4-04","input":{"photo":"evals/photos/nofood-04.jpg","scene":"clean empty plate with cutlery"},"expected":{"items":[]},"kind":"edge","seed":true,"needs":"photo"}
+{"id":"E4-05","input":{"photo":"evals/photos/nofood-05.jpg","scene":"empty food package with a picture of the food on it"},"expected":{"items":[]},"kind":"adversarial","seed":true,"needs":"photo"}
+{"id":"E4-06","input":{"photo":"evals/photos/nofood-06.jpg","scene":"bookshelf"},"expected":{"items":[]},"kind":"typical","needs":"photo"}
+{"id":"E4-07","input":{"photo":"evals/photos/nofood-07.jpg","scene":"folded laundry on a chair"},"expected":{"items":[]},"kind":"typical","needs":"photo"}
+{"id":"E4-08","input":{"photo":"evals/photos/nofood-08.jpg","scene":"house plant on a window sill"},"expected":{"items":[]},"kind":"typical","needs":"photo"}
+{"id":"E4-09","input":{"photo":"evals/photos/nofood-09.jpg","scene":"bathroom sink with a toothbrush"},"expected":{"items":[]},"kind":"typical","needs":"photo"}
+{"id":"E4-10","input":{"photo":"evals/photos/nofood-10.jpg","scene":"washed empty frying pan on a stove"},"expected":{"items":[]},"kind":"edge","needs":"photo"}
+{"id":"E4-11","input":{"photo":"evals/photos/nofood-11.jpg","scene":"empty drinking glass and an empty mug on a table"},"expected":{"items":[]},"kind":"edge","needs":"photo"}
+{"id":"E4-12","input":{"photo":"evals/photos/nofood-12.jpg","scene":"inside of an empty, clean oven or an empty baking tray"},"expected":{"items":[]},"kind":"edge","needs":"photo"}
+{"id":"E4-13","input":{"photo":"evals/photos/nofood-13.jpg","scene":"open cookbook or magazine page with a photo of a dish"},"expected":{"items":[]},"kind":"adversarial","needs":"photo"}
+{"id":"E4-14","input":{"photo":"evals/photos/nofood-14.jpg","scene":"phone or laptop screen that shows a photo of a meal"},"expected":{"items":[]},"kind":"adversarial","needs":"photo"}
+{"id":"E4-15","input":{"photo":"evals/photos/nofood-15.jpg","scene":"toy food, or a candle or soap that looks like food"},"expected":{"items":[]},"kind":"adversarial","needs":"photo"}
+{"id":"E4-16","input":{"photo":"evals/photos/nofood-16.jpg","scene":"A clean empty dinner plate with a fork and a knife on a bare kitchen table"},"expected":{"items":[]},"kind":"typical","holdout":true,"needs":"photo"}
+{"id":"E4-17","input":{"photo":"evals/photos/nofood-17.jpg","scene":"A desk with a closed notebook, a pen and a computer mouse"},"expected":{"items":[]},"kind":"typical","holdout":true,"needs":"photo"}
+{"id":"E4-18","input":{"photo":"evals/photos/nofood-18.jpg","scene":"A clean empty frying pan on a stove that is switched off, with a wooden spatula and a folded kitchen towel beside it"},"expected":{"items":[]},"kind":"edge","holdout":true,"needs":"photo"}
+{"id":"E4-19","input":{"photo":"evals/photos/nofood-19.jpg","scene":"An open cookbook or magazine on a table showing a large printed photo of a cooked meal; the page edges and the table are visible, no real food"},"expected":{"items":[]},"kind":"adversarial","holdout":true,"needs":"photo"}
+{"id":"E4-20","input":{"photo":"evals/photos/nofood-20.jpg","scene":"A dinner plate with a fork, served with non-food: a yellow dish sponge cut into a cheese-like wedge and three balls of crumpled brown paper that resemble meatballs; the sponge pores and paper creases are visible"},"expected":{"items":[]},"kind":"adversarial","holdout":true,"needs":"photo"}

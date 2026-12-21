@@ -1,0 +1,24 @@
+{"id": "J-01", "main_dishes": ["chicken breast", "rice"], "items": ["grilled chicken", "white rice", "cucumber"], "label": "pass"}
+{"id": "J-02", "main_dishes": ["chicken breast", "rice"], "items": ["grilled chicken", "couscous"], "label": "fail"}
+{"id": "J-03", "main_dishes": ["pasta"], "items": ["spaghetti with tomato sauce"], "label": "pass"}
+{"id": "J-04", "main_dishes": ["pasta"], "items": ["tomato sauce", "parmesan"], "label": "fail"}
+{"id": "J-05", "main_dishes": ["fried eggs", "bread"], "items": ["sunny-side-up eggs", "toast"], "label": "pass"}
+{"id": "J-06", "main_dishes": ["fried eggs", "bread"], "items": ["fried eggs", "butter"], "label": "fail"}
+{"id": "J-07", "main_dishes": ["soup or stew"], "items": ["borscht"], "label": "pass"}
+{"id": "J-08", "main_dishes": ["soup or stew"], "items": ["mixed vegetables"], "label": "fail"}
+{"id": "J-09", "main_dishes": ["salad"], "items": ["Greek salad"], "label": "pass"}
+{"id": "J-10", "main_dishes": ["salad"], "items": ["lettuce", "tomato", "cucumber", "olive oil"], "label": "pass"}
+{"id": "J-11", "main_dishes": ["oatmeal"], "items": ["porridge with berries"], "label": "pass"}
+{"id": "J-12", "main_dishes": ["oatmeal"], "items": ["yogurt", "blueberries"], "label": "fail"}
+{"id": "J-13", "main_dishes": ["salmon", "potatoes"], "items": ["baked fish", "boiled potatoes"], "label": "pass"}
+{"id": "J-14", "main_dishes": ["salmon", "potatoes"], "items": ["salmon fillet with roast potatoes"], "label": "pass"}
+{"id": "J-15", "main_dishes": ["burger", "french fries"], "items": ["cheeseburger", "fries", "ketchup"], "label": "pass"}
+{"id": "J-16", "main_dishes": ["burger", "french fries"], "items": ["beef patty", "bun", "fries"], "label": "pass"}
+{"id": "J-17", "main_dishes": ["pizza"], "items": ["flatbread with cheese"], "label": "pass"}
+{"id": "J-18", "main_dishes": ["pizza"], "items": ["Margherita"], "label": "pass"}
+{"id": "J-19", "main_dishes": ["yogurt", "granola"], "items": ["Greek yogurt", "muesli"], "label": "pass"}
+{"id": "J-20", "main_dishes": ["yogurt", "granola"], "items": ["granola bowl"], "label": "pass"}
+{"id": "J-21", "main_dishes": ["pancakes"], "items": ["crepes with jam"], "label": "pass"}
+{"id": "J-22", "main_dishes": ["tuna sandwich"], "items": ["sandwich"], "label": "pass"}
+{"id": "J-23", "main_dishes": ["beef steak", "mashed potatoes"], "items": ["pork chop", "mashed potatoes"], "label": "fail"}
+{"id": "J-24", "main_dishes": ["fried rice", "shrimp"], "items": ["rice with seafood"], "label": "pass"}

@@ -1,0 +1,12 @@
+# Stack choices — the input of /tech-plan. Copy to specs/stack.yml, or let /tech-plan create it.
+# TODO = /tech-plan asks you · auto = /tech-plan takes its Recommended option, no question
+# any other value = decided, no question. The plan itself is specs/tech-overview.md.
+interface: web        # cli | web | api | bot | service | library
+language: js-jsdoc    # ts | js-jsdoc | python | go | rust | <other>
+storage: files        # none | files | sqlite | postgres | <other>
+data_access: none     # none | raw-sql | query-builder | orm
+architecture: layered # single-module | layered | hexagonal
+containers: none      # none | docker | kubernetes | pm2 (pm2: Node.js runtime only) — always asked, never auto
+distribution: none    # none (local run) | registry (npm, PyPI, crates.io) | binary | server
+configs: [lint, format, editorconfig]  # config stubs /build creates — list of: lint, format, editorconfig; or none
+notes: "Fastify on Node.js; UI from @symblight/wc-material; model claude-haiku-5-5; local only, no deploy target for now; phase 2: postgres, raw-sql, docker"
